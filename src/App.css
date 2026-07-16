@@ -1,0 +1,692 @@
+/* =========================================
+   Google Font
+========================================= */
+@import url("https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap");
+
+/* =========================================
+   Reset
+========================================= */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Epilogue", sans-serif;
+  background: hsl(0, 0%, 98%);
+  color: hsl(0, 0%, 8%);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================================
+   App
+========================================= */
+
+.app {
+  min-height: 100vh;
+}
+
+/* =========================================
+   Header
+========================================= */
+
+header {
+  width: 100%;
+}
+
+.navbar {
+  max-width: 1440px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 28px 40px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.logo {
+  width: 84px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* Needed for dropdown positioning */
+.nav-link-container {
+  position: relative;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: hsl(0, 0%, 41%);
+  cursor: pointer;
+
+  transition: all .3s ease;
+}
+
+.nav-link:hover {
+  color: black;
+}
+
+.nav-link img {
+  width: 10px;
+  transition: transform .3s ease;
+}
+
+.link-open {
+  color: black;
+}
+
+.link-open img {
+  transform: rotate(180deg);
+}
+
+/* =========================================
+   Registration
+========================================= */
+
+.registration {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.registration button:first-child {
+  color: hsl(0, 0%, 41%);
+  font-size: 15px;
+}
+
+.registration button:first-child:hover {
+  color: black;
+}
+
+.registration button:last-child {
+  border: 2px solid hsl(0,0%,41%);
+  border-radius: 14px;
+
+  padding: 12px 24px;
+
+  color: hsl(0,0%,41%);
+
+  transition: .3s;
+}
+
+.registration button:last-child:hover {
+  color: black;
+  border-color: black;
+}
+
+/* =========================================
+   Menu Icons
+========================================= */
+
+.open-menu,
+.close-menu {
+  display: none;
+  width: 30px;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .open-menu {
+    display: block;
+  }
+}
+
+/* =========================================
+   Dropdown
+========================================= */
+
+.dropdown-list {
+  position: absolute;
+  top: 45px;
+  left: 0;
+
+  min-width: 180px;
+
+  background: white;
+  border-radius: 12px;
+
+  padding: 20px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+
+  z-index: 1000;
+}
+
+.dropdown-link:not(:last-child) {
+  margin-bottom: 14px;
+}
+
+.dropdown-link a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: hsl(0, 0%, 41%);
+  font-size: 15px;
+
+  transition: color 0.3s ease;
+}
+
+.dropdown-link a:hover {
+  color: hsl(0, 0%, 8%);
+}
+
+.dropdown-link img {
+  width: 16px;
+  height: 16px;
+}
+
+/* =========================================
+   Hero Section
+========================================= */
+
+.hero {
+  max-width: 1200px;
+  margin: 70px auto 0;
+
+  padding: 0 50px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 90px;
+}
+
+.text-content {
+  flex: 1;
+  max-width: 540px;
+}
+
+.text-content h1 {
+  font-size: 5rem;
+  line-height: 0.95;
+  font-weight: 700;
+
+  color: hsl(0, 0%, 8%);
+
+  margin-bottom: 50px;
+}
+
+.text-content p {
+  max-width: 470px;
+
+  font-size: 18px;
+  line-height: 1.7;
+
+  color: hsl(0, 0%, 41%);
+
+  margin-bottom: 45px;
+}
+
+.learn-btn {
+  background: hsl(0, 0%, 8%);
+  color: white;
+
+  border: 2px solid hsl(0, 0%, 8%);
+  border-radius: 14px;
+
+  padding: 16px 32px;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+
+.learn-btn:hover {
+  background: transparent;
+  color: hsl(0, 0%, 8%);
+}
+
+.clients {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-top: 100px;
+}
+
+.clients img {
+  width: 85px;
+}
+
+/* =========================================
+   Hero Image
+========================================= */
+
+.hero picture {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero picture img {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* =========================================
+   Animation
+========================================= */
+
+.text-content,
+.hero picture {
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   Overlay
+========================================= */
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 250px;   /* leave space for the menu */
+  bottom: 0;
+
+  background: rgba(0, 0, 0, 0.6);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: opacity .3s ease, visibility .3s ease;
+
+  z-index: 1000;
+}
+
+/* =========================================
+   Mobile Menu
+========================================= */
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+
+  width: 250px;
+  height: 100vh;
+
+  background: white;
+
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 1001;
+
+  transition: transform .3s ease;
+}
+
+
+.mobile-menu .close-menu {
+  display: block;
+  width: 26px;
+  margin-left: auto;
+  margin-bottom: 40px;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.mobile-nav li {
+  color: hsl(0, 0%, 41%);
+}
+
+.mobile-nav .nav-link {
+  justify-content: flex-start;
+}
+
+.mobile-registration {
+  margin-top: 40px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mobile-registration button:first-child {
+  color: hsl(0, 0%, 41%);
+  font-size: 16px;
+}
+
+.mobile-registration button:last-child {
+  border: 2px solid hsl(0, 0%, 41%);
+  border-radius: 14px;
+
+  padding: 14px;
+
+  color: hsl(0, 0%, 41%);
+}
+
+/* =========================================
+   Footer
+========================================= */
+
+.attribution {
+  margin-top: 60px;
+  padding: 20px;
+
+  text-align: center;
+
+  font-size: 12px;
+  color: hsl(0, 0%, 41%);
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   Tablet / Mobile
+========================================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 22px 20px;
+  }
+
+  .nav-links,
+  .registration {
+    display: none;
+  }
+
+  .open-menu {
+    display: block;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+
+    gap: 50px;
+
+    text-align: center;
+
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .text-content {
+    max-width: 100%;
+  }
+
+  .text-content h1 {
+    font-size: 2.3rem;
+    margin-bottom: 25px;
+  }
+
+  .text-content p {
+    max-width: 100%;
+    font-size: 16px;
+    margin-bottom: 35px;
+  }
+
+  .learn-btn {
+    padding: 14px 30px;
+    font-size: 16px;
+  }
+
+  .hero picture img {
+    max-width: 420px;
+  }
+
+  .clients {
+    margin-top: 55px;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .clients img {
+    width: 70px;
+  }
+
+  .dropdown-list {
+    position: static;
+
+    background: transparent;
+    box-shadow: none;
+
+    padding: 12px 0 0 20px;
+    margin-top: 10px;
+  }
+
+  .dropdown-link:not(:last-child) {
+    margin-bottom: 12px;
+  }
+}
+
+
+/* =========================================
+   Small Mobile
+========================================= */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 18px 16px;
+  }
+
+  .logo {
+    width: 80px;
+  }
+
+  .hero {
+    margin-top: 0;
+    padding: 0 16px 40px;
+    gap: 40px;
+  }
+
+  .hero picture img {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .text-content h1 {
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+
+  .text-content p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .learn-btn {
+    padding: 14px 26px;
+    font-size: 15px;
+  }
+
+  .clients {
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 45px;
+  }
+
+  .clients img {
+    width: 60px;
+  }
+
+  .mobile-menu {
+    width: 240px;
+    padding: 24px 20px;
+  }
+}
+
+/* =========================================
+   Desktop Only
+========================================= */
+
+@media (min-width: 769px) {
+
+  .mobile-menu,
+  .overlay {
+    display: none !important;
+  }
+
+  .open-menu,
+  .close-menu {
+    display: none;
+  }
+
+  .hero {
+    min-height: calc(100vh - 160px);
+  }
+}
+
+/* =========================================
+   Utility Classes
+========================================= */
+
+.dropdown-list {
+  list-style: none;
+}
+
+.dropdown-link a {
+  text-decoration: none;
+}
+
+.dropdown-link img {
+  flex-shrink: 0;
+}
+
+.learn-btn,
+.registration button,
+.dropdown-link a,
+.nav-link {
+  transition: all 0.3s ease;
+}
+
+.nav-link {
+  user-select: none;
+}
+
+.learn-btn:focus,
+.registration button:focus,
+.nav-link:focus {
+  outline: none;
+}
+
+/* =========================================
+   Better Hover Effects
+========================================= */
+
+.nav-link:hover {
+  color: hsl(0, 0%, 8%);
+}
+
+.dropdown-link a:hover {
+  color: hsl(0, 0%, 8%);
+}
+
+.mobile-registration button:first-child:hover {
+  color: hsl(0, 0%, 8%);
+}
+
+.mobile-registration button:last-child:hover {
+  color: hsl(0, 0%, 8%);
+  border-color: hsl(0, 0%, 8%);
+}
+
+.learn-btn:hover {
+  background: transparent;
+  color: hsl(0, 0%, 8%);
+}
+
+/* =========================================
+   Cypress Compatibility
+========================================= */
+
+.dropdown-list {
+  display: block;
+}
+
+.dropdown-link {
+  display: block;
+}
+
+.registration {
+  visibility: visible;
+}
+
+.logo {
+  display: block;
+}
+
+.clients img {
+  display: block;
+}
+
+.attribution {
+  display: block;
+}
+
+/* =========================================
+   End
+========================================= */
